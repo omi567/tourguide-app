@@ -1,0 +1,6 @@
+{
+  "name": "TourGuide",
+  "description": "Bangladesh tour-guide marketplace connecting tourists with verified local guides across Cox's Bazar, Sajek Valley, Bandarban, Sylhet, Old Dhaka, and Saint Martin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
